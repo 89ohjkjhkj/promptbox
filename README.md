@@ -7,7 +7,7 @@
 [![PyPI version](https://badge.fury.io/py/promptbox.svg)](https://badge.fury.io/py/promptbox)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/promptbox?style=social)](https://github.com/YOUR_USERNAME/promptbox/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/89ohjkjhkj/promptbox?style=social)](https://github.com/89ohjkjhkj/promptbox/stargazers)
 
 ```
 pb add       →  save a prompt
@@ -51,7 +51,7 @@ pip install promptbox
 Or install from source:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/promptbox
+git clone https://github.com/89ohjkjhkj/promptbox
 cd promptbox
 pip install -e .
 ```
@@ -170,7 +170,7 @@ Running `pb use <id>` will prompt you for `tone`, `recipient`, `topic`, and `wor
 PRs welcome! If you have a great prompt collection to share, open an issue — we're planning a community prompt library.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/promptbox
+git clone https://github.com/89ohjkjhkj/promptbox
 cd promptbox
 pip install -e ".[dev]"
 ```

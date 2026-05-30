@@ -30,9 +30,9 @@ pb = "promptbox.cli:main"
 promptbox = "promptbox.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/promptbox"
-Repository = "https://github.com/YOUR_USERNAME/promptbox"
-Issues = "https://github.com/YOUR_USERNAME/promptbox/issues"
+Homepage = "https://github.com/89ohjkjhkj/promptbox"
+Repository = "https://github.com/89ohjkjhkj/promptbox"
+Issues = "https://github.com/89ohjkjhkj/promptbox/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
