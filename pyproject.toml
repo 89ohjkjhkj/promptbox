@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "promptbox"
+version = "0.1.0"
+description = "💧 Your local AI prompt manager — store, organize, search, and reuse prompts from the CLI"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "promptbox contributors" }]
+keywords = ["ai", "prompt", "llm", "cli", "productivity", "chatgpt", "claude"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "click>=8.0",
+    "rich>=13.0",
+    "pyperclip>=1.8",
+]
+
+[project.scripts]
+pb = "promptbox.cli:main"
+promptbox = "promptbox.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR_USERNAME/promptbox"
+Repository = "https://github.com/YOUR_USERNAME/promptbox"
+Issues = "https://github.com/YOUR_USERNAME/promptbox/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]

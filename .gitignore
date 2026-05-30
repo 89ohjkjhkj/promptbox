@@ -1,0 +1,10 @@
+.promptbox/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.egg-info/
+.env
+venv/
+.venv/
